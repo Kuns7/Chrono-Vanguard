@@ -1,0 +1,320 @@
+[gd_scene format=3 uid="uid://b2b2b2b2"]
+
+[ext_resource type="Script" uid="uid://w5qrr8sj2cqg" path="res://scenes/stages/base_town.gd" id="1_town"]
+
+[node name="BaseTown" type="Control" unique_id=711957208]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_town")
+
+[node name="BG" type="ColorRect" parent="." unique_id=1690400420]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0666667, 0.0941176, 0.0823529, 1)
+
+[node name="TabContainer" type="TabContainer" parent="." unique_id=1203983900]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 24
+current_tab = 0
+
+[node name="Map" type="Control" parent="TabContainer" unique_id=378403219]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="VBox" type="VBoxContainer" parent="TabContainer/Map" unique_id=921418144]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 5
+
+[node name="StageButtons" type="HBoxContainer" parent="TabContainer/Map/VBox" unique_id=1040774729]
+layout_mode = 2
+alignment = 1
+
+[node name="Stage1Button" type="Button" parent="TabContainer/Map/VBox/StageButtons" unique_id=317473072]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Stage 1"
+
+[node name="Stage2Button" type="Button" parent="TabContainer/Map/VBox/StageButtons" unique_id=2020558016]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Stage 2"
+
+[node name="Stage3Button" type="Button" parent="TabContainer/Map/VBox/StageButtons" unique_id=2130354549]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Stage 3"
+
+[node name="DiffContainer" type="HBoxContainer" parent="TabContainer/Map/VBox" unique_id=633614282]
+layout_mode = 2
+alignment = 1
+
+[node name="DiffToggle" type="Button" parent="TabContainer/Map/VBox/DiffContainer" unique_id=205621903]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Difficulty: Normal"
+
+[node name="StageInfoLabel" type="Label" parent="TabContainer/Map/VBox" unique_id=1174424180]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Stage details go here..."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EnterStageButton" type="Button" parent="TabContainer/Map/VBox" unique_id=125199328]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 24
+text = "Enter Stage"
+
+[node name="Heroes" type="Control" parent="TabContainer" unique_id=602827371]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="HBox" type="HBoxContainer" parent="TabContainer/Heroes" unique_id=964682055]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = -5.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="LeftPanel" type="VBoxContainer" parent="TabContainer/Heroes/HBox" unique_id=1445309612]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="TabContainer/Heroes/HBox/LeftPanel" unique_id=1858582501]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Select Hero"
+
+[node name="HeroList" type="ItemList" parent="TabContainer/Heroes/HBox/LeftPanel" unique_id=537116115]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 18
+
+[node name="RightPanel" type="VBoxContainer" parent="TabContainer/Heroes/HBox" unique_id=1790186686]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.0
+
+[node name="StatsLabel" type="Label" parent="TabContainer/Heroes/HBox/RightPanel" unique_id=1735854033]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Hero stats..."
+
+[node name="SkillPointsLabel" type="Label" parent="TabContainer/Heroes/HBox/RightPanel" unique_id=1083040956]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Skill Points: 0"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="TabContainer/Heroes/HBox/RightPanel" unique_id=1607162850]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SkillTreeList" type="VBoxContainer" parent="TabContainer/Heroes/HBox/RightPanel/ScrollContainer" unique_id=1944341299]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Inventory" type="Control" parent="TabContainer" unique_id=1394811439]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 2
+
+[node name="TopPanel" type="HBoxContainer" parent="TabContainer/Inventory" unique_id=1154675458]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = -5.0
+offset_bottom = 20.0
+grow_horizontal = 2
+
+[node name="GoldLabel" type="Label" parent="TabContainer/Inventory/TopPanel" unique_id=1655542891]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+text = "Gold: 0"
+
+[node name="MaterialsLabel" type="Label" parent="TabContainer/Inventory/TopPanel" unique_id=1642074604]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+text = "Materials..."
+horizontal_alignment = 2
+
+[node name="GridContainer" type="GridContainer" parent="TabContainer/Inventory" unique_id=1995262228]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -250.0
+offset_right = 400.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 8
+
+[node name="InfoPanel" type="HBoxContainer" parent="TabContainer/Inventory" unique_id=572858172]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = -150.0
+offset_right = -5.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="ItemInfoLabel" type="Label" parent="TabContainer/Inventory/InfoPanel" unique_id=54521496]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+text = "Select item..."
+autowrap_mode = 3
+
+[node name="EquipHeroButton" type="Button" parent="TabContainer/Inventory/InfoPanel" unique_id=1276642456]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_font_sizes/font_size = 20
+text = "Sell Item"
+
+[node name="Blacksmith" type="Control" parent="TabContainer" unique_id=266147958]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 3
+
+[node name="VBox" type="VBoxContainer" parent="TabContainer/Blacksmith" unique_id=1639805487]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBox" type="HBoxContainer" parent="TabContainer/Blacksmith/VBox" unique_id=1018778516]
+layout_mode = 2
+alignment = 1
+
+[node name="HeroList" type="OptionButton" parent="TabContainer/Blacksmith/VBox/HBox" unique_id=186657423]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+
+[node name="EquipType" type="OptionButton" parent="TabContainer/Blacksmith/VBox/HBox" unique_id=373072888]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+
+[node name="UpgradeInfo" type="Label" parent="TabContainer/Blacksmith/VBox" unique_id=483790626]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 20
+text = "Upgrade details..."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="UpgradeButton" type="Button" parent="TabContainer/Blacksmith/VBox" unique_id=398775301]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 22
+text = "Upgrade Equipment"
+
+[node name="Tavern" type="Control" parent="TabContainer" unique_id=1336755318]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 4
+
+[node name="VBox" type="VBoxContainer" parent="TabContainer/Tavern" unique_id=2010880108]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 5.0
+offset_right = -10.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 4
+
+[node name="StatusLabel" type="Label" parent="TabContainer/Tavern/VBox" unique_id=390269355]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Status..."
+horizontal_alignment = 1
+
+[node name="Recruits" type="VBoxContainer" parent="TabContainer/Tavern/VBox" unique_id=820742389]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="LyraInfo" type="Label" parent="TabContainer/Tavern/VBox/Recruits" unique_id=359891148]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Lyra status"
+
+[node name="CaelenInfo" type="Label" parent="TabContainer/Tavern/VBox/Recruits" unique_id=1169163189]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Caelen status"
+
+[node name="ValerieButton" type="Button" parent="TabContainer/Tavern/VBox/Recruits" unique_id=1487937485]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Recruit Valerie: 50,000 Gold"
+
+[node name="Behaviors" type="HBoxContainer" parent="TabContainer/Tavern/VBox" unique_id=1098997612]
+layout_mode = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="TabContainer/Tavern/VBox/Behaviors" unique_id=1443449610]
+layout_mode = 2
+theme_override_font_sizes/font_size = 7
+text = "AI Priority: "
+
+[node name="LyraOpt" type="OptionButton" parent="TabContainer/Tavern/VBox/Behaviors" unique_id=1283674678]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+
+[node name="CaelenOpt" type="OptionButton" parent="TabContainer/Tavern/VBox/Behaviors" unique_id=1586238700]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+
+[node name="ValerieOpt" type="OptionButton" parent="TabContainer/Tavern/VBox/Behaviors" unique_id=43470816]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18

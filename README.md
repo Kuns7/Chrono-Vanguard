@@ -54,26 +54,6 @@ Berikut adalah peta folder utama dalam direktori proyek:
 ```
 
 ---
-
-## 🚀 Cara Menjalankan Game (Development)
-1. Pasang **Godot Engine v4.6.2-stable** di komputer Anda.
-2. Unduh atau kloning repositori proyek ini.
-3. Buka Godot Project Manager, klik **Import**, lalu pilih berkas [project.godot](file:///E:/Project/Chronoguard/project.godot) di dalam folder proyek ini.
-4. Klik tombol **Run (F5)** untuk mulai memainkan game langsung dari editor.
-
----
-
-## 📦 Cara Ekspor Game (Menjadi Windows Executable .exe)
-Untuk membuat berkas game agar bisa diunduh atau dimainkan di luar editor:
-1. Pastikan Anda telah memasang **Godot Export Templates** versi **4.6.2-stable**. Jika belum, unduh berkas `.tpz` melalui tautan resmi di bawah ini:
-   *   [Download Export Templates (GitHub)](https://github.com/godotengine/godot/releases/download/4.6.2-stable/Godot_v4.6.2-stable_export_templates.tpz)
-2. Buka Godot Engine, lalu masuk ke menu **Editor -> Manage Export Templates...** di bagian atas.
-3. Klik tombol **Install from File** di pojok kiri bawah, lalu pilih berkas `.tpz` yang telah Anda unduh.
-4. Setelah terpasang, pergi ke **Project -> Export...**, klik **Add...** lalu pilih **Windows Desktop**.
-5. Tentukan nama berkas keluaran (misalnya `Chronoguard.exe`) lalu klik **Export Project...** di bagian bawah.
-
----
-
 ## 📄 Lisensi & Kredit
 *   **Engine:** Godot Engine 4.6.2-stable
 *   **Programmer & Designer:** DJANU (Pengembang Utama)

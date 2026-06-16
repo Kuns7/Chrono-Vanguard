@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://b0a0a0a0"]
+
+[ext_resource type="Script" uid="uid://udtnid5h6a7k" path="res://scenes/main_menu/main_menu.gd" id="1_main"]
+[ext_resource type="Script" uid="uid://vs4i0cnhct2g" path="res://scenes/main_menu/fantasy_bg.gd" id="2_bg"]
+
+[node name="MainMenu" type="Control" unique_id=1629254646]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="FantasyBackground" type="Control" parent="." unique_id=1467535954]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_bg")
+
+[node name="Title" type="Label" parent="." unique_id=225208662]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -600.0
+offset_top = 100.0
+offset_right = 600.0
+offset_bottom = 200.0
+grow_horizontal = 2
+theme_override_colors/font_shadow_color = Color(0.101961, 0.0627451, 0.0862745, 1)
+theme_override_constants/shadow_offset_x = 4
+theme_override_constants/shadow_offset_y = 4
+theme_override_font_sizes/font_size = 72
+text = "CHRONO VANGUARD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Buttons" type="VBoxContainer" parent="." unique_id=1944651597]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -200.0
+offset_top = -650.0
+offset_right = 200.0
+offset_bottom = -150.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 15
+
+[node name="StartButton" type="Button" parent="Buttons" unique_id=277063445]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Start Journey"
+
+[node name="TavernButton" type="Button" parent="Buttons" unique_id=368457541]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Tavern"
+
+[node name="OptionsButton" type="Button" parent="Buttons" unique_id=429446450]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Options"
+
+[node name="ExitButton" type="Button" parent="Buttons" unique_id=962273492]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Exit Game"

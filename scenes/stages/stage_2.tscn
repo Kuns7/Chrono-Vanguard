@@ -1,0 +1,138 @@
+[gd_scene load_steps=2 format=3 uid="uid://c2c2c2c2"]
+
+[ext_resource type="Script" path="res://scenes/stages/stage_base.gd" id="1_stage"]
+
+[node name="Stage2" type="Node2D"]
+script = ExtResource("1_stage")
+
+[node name="BG" type="ColorRect" parent="."]
+offset_left = -500.0
+offset_top = -500.0
+offset_right = 2500.0
+offset_bottom = 500.0
+color = Color(0.0509804, 0.0784314, 0.054902, 1)
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="."]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(1.5, 1.5)
+
+[node name="SpawnPoint" type="Marker2D" parent="."]
+
+[node name="Boundaries" type="StaticBody2D" parent="."]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Boundaries"]
+polygon = PackedVector2Array(-200, -200, 2100, -200, 2100, 200, -200, 200, -200, -200, -220, -220, -220, 220, 2120, 220, 2120, -220, -220, -220)
+
+[node name="GUI" type="CanvasLayer" parent="."]
+
+[node name="HUD" type="Control" parent="GUI"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PartyList" type="HBoxContainer" parent="GUI/HUD"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -100.0
+offset_right = -20.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 0
+alignment = 1
+
+[node name="ControlsInfo" type="Label" parent="GUI/HUD"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -500.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = 120.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 18
+text = "WASD/Arrows: Move\nTAB: Switch Leader\nClick: Attack\n1-4: Active Skills\n5: Ultimate\nESC: Pause"
+horizontal_alignment = 2
+
+[node name="WaveLabel" type="Label" parent="GUI"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -60.0
+offset_right = 300.0
+offset_bottom = 60.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 36
+text = "WAVE 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ComboLabel" type="Label" parent="GUI"]
+visible = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -200.0
+offset_top = 30.0
+offset_right = 200.0
+offset_bottom = 80.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 28
+text = "COMBO: 0"
+horizontal_alignment = 1
+
+[node name="PauseMenu" type="Panel" parent="GUI"]
+process_mode = 2
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = -120.0
+offset_right = 150.0
+offset_bottom = 120.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="GUI/PauseMenu"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="Title" type="Label" parent="GUI/PauseMenu/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "PAUSED"
+horizontal_alignment = 1
+
+[node name="ResumeBtn" type="Button" parent="GUI/PauseMenu/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Resume"
+
+[node name="QuitBtn" type="Button" parent="GUI/PauseMenu/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Quit to Town"
